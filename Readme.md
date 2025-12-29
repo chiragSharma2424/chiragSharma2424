@@ -35,8 +35,5 @@
 
 ---
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=chiragSharma2424&show_icons=true&theme=transparent" alt="stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=chiragSharma2424&theme=transparent" alt="streak" />
-</p>
+
 
